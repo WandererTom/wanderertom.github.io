@@ -30,5 +30,6 @@
 [[Previously, in Alethyria...]]  
 [[Session 28 (01-11-2026)]] - The Deep One  
 [[Session 29 (15-11-2026)]] - Return to Nordvale  
+[[Session 30 (29-11-2026)]] - The Exchange  
   
-Next session: 29-11-2026  
+Next session: 13-12-2026  

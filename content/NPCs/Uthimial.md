@@ -1,5 +1,6 @@
 ---
 aliases:
+  - Luthimial Uthimial
 type: NPC
 tags:
   - Mage
@@ -17,6 +18,6 @@ motivations:
   - impartial
 encountered: false
 ---
-A great mage who resides in [[Alzar's Tower]]. A small and very old frog kin, with bright green wrinkly skin, huge eyes magnified by even bigger spectacles, and a pointy hat that had obviously been patched many more times than it should’ve been.
+Luthimial Uthimial is a great mage who resides in [[Alzar's Tower]]. He's small and very old frog kin, with bright green wrinkly skin, huge eyes magnified by even bigger spectacles, and a pointy hat that had obviously been patched many more times than it should have been.
 
 Member of the [[Order of the Watchful Mages]].
